@@ -9,3 +9,20 @@ header>nav>a{
     margin: 2px 0px;
     width: 95vw;
 }
+
+header>nav{
+    display: none;
+}
+
+#burger{
+    background-color: rgb(32, 32, 32);
+    width: 100vw;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+}
+
+#burger:hover{
+    background-color: rgb(55, 55, 55);
+}

@@ -52,3 +52,13 @@ main{
 main>p{
     text-indent: 20px;
 }
+
+@media screen and (min-width: 542px) {
+    #burger{
+        display: none;
+    }
+
+    header>nav{
+        display: flex;
+    }
+}
