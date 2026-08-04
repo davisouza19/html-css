@@ -1,0 +1,35 @@
+@charset "UTF-8";
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    transition: 0.2s;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: lightgray;
+}
+
+header{
+    background-color: rgb(132, 132, 132);
+    padding: 10px;
+}
+
+header>h1{
+    color: white;
+    border: 1px dashed black;
+}
+
+header>nav{
+    border: 1px dashed black;
+}
+
+main{
+    background-color: white;
+    margin: 10px;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.533);
+}
