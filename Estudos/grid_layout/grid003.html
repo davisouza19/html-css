@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usando grid-auto </title>
+    <style>
+        .container{
+            border: 3px solid black;
+            display: grid;
+            /*conteudo da aula*/
+            grid-template: repeat(3, 120px) / 1fr 100px 20% 10vw;
+            grid-auto-columns: 80px;
+            grid-auto-rows: 120px;
+            grid-auto-flow: row;
+            /*--------''------*/
+            gap: 2vh;
+            place-items: normal normal;
+            place-content: normal normal;
+        }
+        .iten{
+            border: 3px solid red;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="iten">1fr</div>
+        <div class="iten">100px</div>
+        <div class="iten">20%</div>
+        <div class="iten">10vw</div>
+        <div class="iten">E</div>
+        <div class="iten">F</div>
+        <div class="iten">G</div>
+        <div class="iten">*</div>
+        <div class="iten">*</div>
+        <div class="iten">*</div>
+    </div>
+</body>
+</html>
